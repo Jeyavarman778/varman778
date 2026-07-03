@@ -1,0 +1,468 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Jayavarman | Portfolio</title>
+
+<!-- Google Font -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<!-- Font Awesome -->
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"/>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    scroll-behavior:smooth;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:#081b29;
+    color:#fff;
+}
+
+/* Navbar */
+
+header{
+    width:100%;
+    position:fixed;
+    top:0;
+    left:0;
+    background:#051129;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:18px 10%;
+    z-index:1000;
+}
+
+.logo{
+    font-size:28px;
+    font-weight:bold;
+    color:#00eeff;
+}
+
+nav a{
+    text-decoration:none;
+    color:white;
+    margin-left:25px;
+    transition:.3s;
+}
+
+nav a:hover{
+    color:#00eeff;
+}
+
+/* Hero */
+
+.hero{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:120px 10%;
+    background:linear-gradient(rgba(0,0,0,.6),rgba(0,0,0,.8)),
+    url("https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1500&q=80");
+    background-size:cover;
+    background-position:center;
+}
+
+.hero-text h1{
+    font-size:60px;
+    color:#00eeff;
+}
+
+.hero-text h3{
+    font-size:30px;
+    margin:15px 0;
+}
+
+.hero-text p{
+    font-size:18px;
+    line-height:1.7;
+    max-width:700px;
+}
+
+.btn{
+    display:inline-block;
+    margin-top:25px;
+    padding:12px 30px;
+    background:#00eeff;
+    color:#000;
+    text-decoration:none;
+    border-radius:30px;
+    font-weight:600;
+}
+
+/* Sections */
+
+section{
+    padding:90px 10%;
+}
+
+.title{
+    text-align:center;
+    color:#00eeff;
+    font-size:38px;
+    margin-bottom:40px;
+}
+
+/* About */
+
+.about{
+    text-align:center;
+    line-height:1.8;
+    font-size:18px;
+}
+
+/* Skills */
+
+.skills{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+    gap:20px;
+}
+
+.skill{
+    background:#112e42;
+    padding:20px;
+    border-radius:12px;
+    text-align:center;
+    transition:.3s;
+}
+
+.skill:hover{
+    transform:translateY(-8px);
+    background:#00eeff;
+    color:black;
+}
+
+/* Projects */
+
+.projects{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+    gap:25px;
+}
+
+.card{
+    background:#112e42;
+    padding:25px;
+    border-radius:15px;
+    transition:.3s;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+    box-shadow:0 0 20px cyan;
+}
+
+.card h3{
+    color:#00eeff;
+    margin-bottom:15px;
+}
+
+.card p{
+    line-height:1.7;
+}
+
+/* Education */
+
+.education{
+    text-align:center;
+}
+
+.edu-box{
+    background:#112e42;
+    display:inline-block;
+    padding:30px;
+    border-radius:15px;
+}
+
+/* Contact */
+
+.contact{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:20px;
+}
+
+.contact-box{
+    background:#112e42;
+    padding:25px;
+    border-radius:15px;
+}
+
+.contact-box p{
+    margin:15px 0;
+}
+
+.contact-box a{
+    color:#00eeff;
+    text-decoration:none;
+}
+
+footer{
+    background:#051129;
+    text-align:center;
+    padding:20px;
+    margin-top:50px;
+}
+
+</style>
+</head>
+<body>
+
+<header>
+
+<div class="logo">Jayavarman</div>
+
+<nav>
+<a href="#about">About</a>
+<a href="#skills">Skills</a>
+<a href="#projects">Projects</a>
+<a href="#education">Education</a>
+<a href="#contact">Contact</a>
+</nav>
+
+</header>
+
+<!-- Hero -->
+
+<section class="hero">
+
+<div class="hero-text">
+
+<h1>Jayavarman</h1>
+
+<h3>Bachelor of Technology (B.Tech) in Information Technology</h3>
+
+<p>
+Passionate IT student interested in Web Development, Software Engineering,
+Programming, and Problem Solving. I enjoy building innovative applications,
+learning modern technologies, and continuously improving my technical skills.
+</p>
+
+<a href="#contact" class="btn">Contact Me</a>
+
+</div>
+
+</section>
+
+<!-- About -->
+
+<section id="about">
+
+<h2 class="title">About Me</h2>
+
+<div class="about">
+
+<p>
+
+Hello! I'm <strong>Jayavarman</strong>, a passionate B.Tech Information
+Technology student with a strong interest in technology, software development,
+and problem-solving. I enjoy learning new programming languages, building
+projects, and improving my technical skills. My goal is to become a skilled
+IT professional who develops innovative and efficient software solutions.
+
+</p>
+
+</div>
+
+</section>
+
+<!-- Skills -->
+
+<section id="skills">
+
+<h2 class="title">Skills</h2>
+
+<div class="skills">
+
+<div class="skill">HTML5</div>
+<div class="skill">CSS3</div>
+<div class="skill">JavaScript</div>
+<div class="skill">Python</div>
+<div class="skill">C Programming</div>
+<div class="skill">Java</div>
+<div class="skill">SQL</div>
+<div class="skill">Git & GitHub</div>
+<div class="skill">Responsive Web Design</div>
+<div class="skill">Problem Solving</div>
+<div class="skill">Teamwork</div>
+<div class="skill">Time Management</div>
+
+</div>
+
+</section>
+
+<!-- Projects -->
+
+<section id="projects">
+
+<h2 class="title">Projects</h2>
+
+<div class="projects">
+
+<div class="card">
+
+<h3>🌐 Personal Portfolio Website</h3>
+
+<p>
+
+<b>Technologies:</b> HTML, CSS, JavaScript
+
+<br><br>
+
+Designed and developed a responsive personal portfolio website to showcase
+my profile, skills, education, projects, and contact information.
+
+</p>
+
+</div>
+
+<div class="card">
+
+<h3>📚 Student Management System</h3>
+
+<p>
+
+<b>Technologies:</b> Java, MySQL
+
+<br><br>
+
+Developed a desktop application to manage student records, including
+adding, updating, deleting, and searching student information.
+
+</p>
+
+</div>
+
+<div class="card">
+
+<h3>✅ To-Do List Web Application</h3>
+
+<p>
+
+<b>Technologies:</b> HTML, CSS, JavaScript
+
+<br><br>
+
+Created a task management application with Local Storage for saving tasks.
+
+</p>
+
+</div>
+
+<div class="card">
+
+<h3>🌦 Weather Forecast App</h3>
+
+<p>
+
+<b>Technologies:</b> HTML, CSS, JavaScript, Weather API
+
+<br><br>
+
+Displays live weather information including temperature, humidity,
+and wind speed.
+
+</p>
+
+</div>
+
+<div class="card">
+
+<h3>🧮 Calculator</h3>
+
+<p>
+
+<b>Technologies:</b> HTML, CSS, JavaScript
+
+<br><br>
+
+Responsive calculator for performing basic arithmetic operations.
+
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- Education -->
+
+<section id="education">
+
+<h2 class="title">Education</h2>
+
+<div class="education">
+
+<div class="edu-box">
+
+<h2>Bachelor of Technology (B.Tech)</h2>
+
+<h3>Information Technology</h3>
+
+<p>Currently Pursuing</p>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- Contact -->
+
+<section id="contact">
+
+<h2 class="title">Contact</h2>
+
+<div class="contact">
+
+<div class="contact-box">
+
+<p><i class="fa-solid fa-phone"></i>
+<strong> Phone:</strong> +91 9087636445</p>
+
+<p><i class="fa-brands fa-instagram"></i>
+<strong> Instagram:</strong>
+<a href="https://instagram.com/maniraj5340" target="_blank">
+@maniraj5340
+</a>
+</p>
+
+<p><i class="fa-brands fa-linkedin"></i>
+<strong> LinkedIn:</strong>
+<a href="#" target="_blank">
+linkedin.com/in/your-linkedin-username
+</a>
+</p>
+
+<p><i class="fa-solid fa-envelope"></i>
+<strong> Email:</strong> 720724110041
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<footer>
+
+© 2026 Jayavarman | All Rights Reserved
+
+</footer>
+
+</body>
+</html>
